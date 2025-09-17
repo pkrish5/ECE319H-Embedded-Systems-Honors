@@ -1,0 +1,53 @@
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE/Editor files
+.theia/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.settings/
+.loadpath
+.recommenders
+
+# Build artifacts
+*.o
+*.obj
+*.exe
+*.out
+*.bin
+*.hex
+*.elf
+*.map
+*.lst
+*.sym
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Temporary files
+temp/
+tmp/
+*.log
+
+# Zip files (keeping source code instead)
+*.zip
+
+# Specific to this project
+TExaSdisplay.exe
